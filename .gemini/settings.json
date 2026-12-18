@@ -1,0 +1,31 @@
+{
+  "project": "Plants V3 - Plant Growth Timelapse",
+  "root": "D:\\Projects\\ai\\comfy-ui\\claude-plant\\Plants V3",
+  "mcpServers": {
+    "cinematic-clips": {
+      "command": "npx",
+      "args": ["-y", "@anthropic/mcp-server-cinematic-clips"],
+      "env": {}
+    },
+    "workspace": {
+      "command": "npx",
+      "args": ["-y", "@anthropic/mcp-server-workspace"],
+      "env": {}
+    }
+  },
+  "env": {
+    "PLANT_PROJECT_ROOT": "D:\\Projects\\ai\\comfy-ui\\claude-plant\\Plants V3",
+    "CINEMATIC_CLIPS_PROJECT": "Plant Timelapse",
+    "CINEMATIC_CLIPS_SEASON": "Flowers",
+    "DEFAULT_RESOLUTION": "480p",
+    "DEFAULT_ASPECT_RATIO": "9:16",
+    "DEFAULT_CLIP_DURATION": "5"
+  },
+  "instructions": [
+    "Follow CLAUDE.md for workflow",
+    "Use master_prompt.md for production specs",
+    "Load h3-prompt-writing skill for H3 prompt structures",
+    "No decorative props in Scene Kits",
+    "Support structures only for vining/climbing plants"
+  ]
+}

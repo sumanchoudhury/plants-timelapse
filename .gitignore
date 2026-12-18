@@ -1,0 +1,50 @@
+# Plant Timelapse Project - Git Ignore
+
+# Output files
+*.mp4
+*.mov
+*.avi
+*.mkv
+outputs/
+*.log
+
+# ComfyUI
+ComfyUI/
+comfyui/
+models/
+custom_nodes/
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+
+# Node modules
+node_modules/
+
+# Python virtual environments
+venv/
+env/
+.env
+
+# Large data files
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+
+# Activity logs
+.claude/activity.log
